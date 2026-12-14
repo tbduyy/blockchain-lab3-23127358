@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.deployer.env
+.next/
+.vercel/
+packages/hardhat/cache/
+packages/hardhat/artifacts/
+packages/hardhat/typechain-types/
+.DS_Store
+*.log
+

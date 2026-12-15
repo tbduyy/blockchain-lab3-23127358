@@ -1,0 +1,184 @@
+{
+  "address": "0x62b9a79f2a1068f32f9692b0b7b6c1cdde3d0ce4",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "_oracle",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "assertionId",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "bool",
+          "name": "resolvedValue",
+          "type": "bool"
+        }
+      ],
+      "name": "DisputeSettled",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "oracle",
+      "outputs": [
+        {
+          "internalType": "contract IOptimisticOracle",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "owner",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "newOracle",
+          "type": "address"
+        }
+      ],
+      "name": "setOracle",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "assertionId",
+          "type": "uint256"
+        },
+        {
+          "internalType": "bool",
+          "name": "resolvedValue",
+          "type": "bool"
+        }
+      ],
+      "name": "settleDispute",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "stateMutability": "payable",
+      "type": "receive"
+    }
+  ],
+  "contractName": "Decider",
+  "sourceName": "contracts/02_Optimistic/Decider.sol",
+  "bytecode": "0x6080604052348015600e575f5ffd5b50604051610377380380610377833981016040819052602b91605c565b5f8054336001600160a01b031991821617909155600180549091166001600160a01b03929092169190911790556087565b5f60208284031215606b575f5ffd5b81516001600160a01b03811681146080575f5ffd5b9392505050565b6102e3806100945f395ff3fe608060405260043610610041575f3560e01c80637adbf9731461004c5780637dc0d1d01461006d5780638da5cb5b146100a857806392305435146100c6575f5ffd5b3661004857005b5f5ffd5b348015610057575f5ffd5b5061006b61006636600461024e565b6100e5565b005b348015610078575f5ffd5b5060015461008c906001600160a01b031681565b6040516001600160a01b03909116815260200160405180910390f35b3480156100b3575f5ffd5b505f5461008c906001600160a01b031681565b3480156100d1575f5ffd5b5061006b6100e036600461027b565b610165565b5f546001600160a01b031633146101435760405162461bcd60e51b815260206004820152601960248201527f4f6e6c79206f776e65722063616e20736574206f7261636c650000000000000060448201526064015b60405180910390fd5b600180546001600160a01b0319166001600160a01b0392909216919091179055565b60018210156101ad5760405162461bcd60e51b8152602060048201526014602482015273125b9d985b1a5908185cdcd95c9d1a5bdb88125160621b604482015260640161013a565b60015460405163db4295b760e01b81526004810184905282151560248201526001600160a01b039091169063db4295b7906044015f604051808303815f87803b1580156101f8575f5ffd5b505af115801561020a573d5f5f3e3d5ffd5b50505050817faa76612075dcf5624c76b21b3b0f6babbeee4e6b6197fb4fb4a2a5654724812a82604051610242911515815260200190565b60405180910390a25050565b5f6020828403121561025e575f5ffd5b81356001600160a01b0381168114610274575f5ffd5b9392505050565b5f5f6040838503121561028c575f5ffd5b82359150602083013580151581146102a2575f5ffd5b80915050925092905056fea26469706673582212203467bfdf5114f814026887d39e45aacbb50f227c007af17e281957c92dfcccd264736f6c634300081e0033",
+  "deployedBytecode": "0x608060405260043610610041575f3560e01c80637adbf9731461004c5780637dc0d1d01461006d5780638da5cb5b146100a857806392305435146100c6575f5ffd5b3661004857005b5f5ffd5b348015610057575f5ffd5b5061006b61006636600461024e565b6100e5565b005b348015610078575f5ffd5b5060015461008c906001600160a01b031681565b6040516001600160a01b03909116815260200160405180910390f35b3480156100b3575f5ffd5b505f5461008c906001600160a01b031681565b3480156100d1575f5ffd5b5061006b6100e036600461027b565b610165565b5f546001600160a01b031633146101435760405162461bcd60e51b815260206004820152601960248201527f4f6e6c79206f776e65722063616e20736574206f7261636c650000000000000060448201526064015b60405180910390fd5b600180546001600160a01b0319166001600160a01b0392909216919091179055565b60018210156101ad5760405162461bcd60e51b8152602060048201526014602482015273125b9d985b1a5908185cdcd95c9d1a5bdb88125160621b604482015260640161013a565b60015460405163db4295b760e01b81526004810184905282151560248201526001600160a01b039091169063db4295b7906044015f604051808303815f87803b1580156101f8575f5ffd5b505af115801561020a573d5f5f3e3d5ffd5b50505050817faa76612075dcf5624c76b21b3b0f6babbeee4e6b6197fb4fb4a2a5654724812a82604051610242911515815260200190565b60405180910390a25050565b5f6020828403121561025e575f5ffd5b81356001600160a01b0381168114610274575f5ffd5b9392505050565b5f5f6040838503121561028c575f5ffd5b82359150602083013580151581146102a2575f5ffd5b80915050925092905056fea26469706673582212203467bfdf5114f814026887d39e45aacbb50f227c007af17e281957c92dfcccd264736f6c634300081e0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/02_Optimistic/Decider.sol",
+  "devdoc": {
+    "kind": "dev",
+    "methods": {
+      "settleDispute(uint256,bool)": {
+        "params": {
+          "assertionId": "The ID of the assertion to settle",
+          "resolvedValue": "The true/false outcome determined by the decider"
+        }
+      }
+    },
+    "version": 1
+  },
+  "evm": {
+    "gasEstimates": {
+      "creation": {
+        "codeDepositCost": "147800",
+        "executionCost": "infinite",
+        "totalCost": "infinite"
+      },
+      "external": {
+        "oracle()": "2324",
+        "owner()": "2345",
+        "setOracle(address)": "26651",
+        "settleDispute(uint256,bool)": "infinite"
+      }
+    }
+  },
+  "metadata": "{\"compiler\":{\"version\":\"0.8.30+commit.73712a01\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[{\"internalType\":\"address\",\"name\":\"_oracle\",\"type\":\"address\"}],\"stateMutability\":\"nonpayable\",\"type\":\"constructor\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"uint256\",\"name\":\"assertionId\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"bool\",\"name\":\"resolvedValue\",\"type\":\"bool\"}],\"name\":\"DisputeSettled\",\"type\":\"event\"},{\"inputs\":[],\"name\":\"oracle\",\"outputs\":[{\"internalType\":\"contract IOptimisticOracle\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"owner\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"newOracle\",\"type\":\"address\"}],\"name\":\"setOracle\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"assertionId\",\"type\":\"uint256\"},{\"internalType\":\"bool\",\"name\":\"resolvedValue\",\"type\":\"bool\"}],\"name\":\"settleDispute\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"stateMutability\":\"payable\",\"type\":\"receive\"}],\"devdoc\":{\"kind\":\"dev\",\"methods\":{\"settleDispute(uint256,bool)\":{\"params\":{\"assertionId\":\"The ID of the assertion to settle\",\"resolvedValue\":\"The true/false outcome determined by the decider\"}}},\"version\":1},\"userdoc\":{\"kind\":\"user\",\"methods\":{\"settleDispute(uint256,bool)\":{\"notice\":\"Settle a dispute by determining the true/false outcome\"}},\"version\":1}},\"settings\":{\"compilationTarget\":{\"project/contracts/02_Optimistic/Decider.sol\":\"Decider\"},\"evmVersion\":\"prague\",\"libraries\":{},\"metadata\":{\"bytecodeHash\":\"ipfs\",\"useLiteralContent\":true},\"optimizer\":{\"enabled\":true,\"runs\":200},\"remappings\":[]},\"sources\":{\"project/contracts/02_Optimistic/Decider.sol\":{\"content\":\"// SPDX-License-Identifier: MIT\\r\\npragma solidity >=0.8.0 <0.9.0;\\r\\n\\r\\ncontract Decider {\\r\\n    address public owner;\\r\\n    IOptimisticOracle public oracle;\\r\\n\\r\\n    event DisputeSettled(uint256 indexed assertionId, bool resolvedValue);\\r\\n\\r\\n    constructor(address _oracle) {\\r\\n        owner = msg.sender;\\r\\n        oracle = IOptimisticOracle(_oracle);\\r\\n    }\\r\\n\\r\\n    /**\\r\\n     * @notice Settle a dispute by determining the true/false outcome\\r\\n     * @param assertionId The ID of the assertion to settle\\r\\n     * @param resolvedValue The true/false outcome determined by the decider\\r\\n     */\\r\\n    function settleDispute(uint256 assertionId, bool resolvedValue) external {\\r\\n        require(assertionId >= 1, \\\"Invalid assertion ID\\\");\\r\\n\\r\\n        // Call the oracle's settleAssertion function\\r\\n        oracle.settleAssertion(assertionId, resolvedValue);\\r\\n\\r\\n        emit DisputeSettled(assertionId, resolvedValue);\\r\\n    }\\r\\n\\r\\n    function setOracle(address newOracle) external {\\r\\n        require(msg.sender == owner, \\\"Only owner can set oracle\\\");\\r\\n        oracle = IOptimisticOracle(newOracle);\\r\\n    }\\r\\n\\r\\n    /**\\r\\n     * @notice Allow the contract to receive ETH\\r\\n     */\\r\\n    receive() external payable {}\\r\\n}\\r\\n\\r\\ninterface IOptimisticOracle {\\r\\n    function settleAssertion(uint256, bool) external;\\r\\n}\\r\\n\",\"keccak256\":\"0x5364847248e1e0807182462ee4cde9123ea17ad3bc78d05c0c76b9ea7b8554c7\",\"license\":\"MIT\"}},\"version\":1}",
+  "storageLayout": {
+    "storage": [
+      {
+        "astId": 3,
+        "contract": "project/contracts/02_Optimistic/Decider.sol:Decider",
+        "label": "owner",
+        "offset": 0,
+        "slot": "0",
+        "type": "t_address"
+      },
+      {
+        "astId": 6,
+        "contract": "project/contracts/02_Optimistic/Decider.sol:Decider",
+        "label": "oracle",
+        "offset": 0,
+        "slot": "1",
+        "type": "t_contract(IOptimisticOracle)91"
+      }
+    ],
+    "types": {
+      "t_address": {
+        "encoding": "inplace",
+        "label": "address",
+        "numberOfBytes": "20"
+      },
+      "t_contract(IOptimisticOracle)91": {
+        "encoding": "inplace",
+        "label": "contract IOptimisticOracle",
+        "numberOfBytes": "20"
+      }
+    }
+  },
+  "userdoc": {
+    "kind": "user",
+    "methods": {
+      "settleDispute(uint256,bool)": {
+        "notice": "Settle a dispute by determining the true/false outcome"
+      }
+    },
+    "version": 1
+  },
+  "argsData": "0x000000000000000000000000e08c74f9085d0e501b78580af91cd011d06d5e82",
+  "transaction": {
+    "hash": "0xc9897ae1ad68979175e1ce9fd7c6f664b78752a376b49051e16a8c25da5b4690",
+    "nonce": "0x13",
+    "origin": "0x3c08131ec74d22b4504e4225610e4ecf219cb047"
+  },
+  "receipt": {
+    "blockHash": "0xc156f69323ed1aafb4a13c0b7a4977e1f2c9daebacd4dee9ff3588bc0a783f49",
+    "blockNumber": "0xbc4b99",
+    "transactionIndex": "0x2c"
+  }
+}
